@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Check your battery, spot connection drops, and measure stick drift.</strong><br>
-  Keep native PlayStation input in supported games. No account or new controller driver required.
+  Native input by default. No account or extra drivers.
 </p>
 
 <p align="center">
@@ -14,8 +14,7 @@
 <p align="center">
   <a href="https://github.com/spencer-life/Padlane/releases/latest">v1.1.1 (x64)</a> ·
   <a href="https://github.com/spencer-life/Padlane/releases/download/v1.1.1/Padlane-1.1.1-Portable-x64.zip">Portable ZIP</a> ·
-  <a href="https://github.com/spencer-life/Padlane/releases/download/v1.1.1/Quick-start.txt">Quick start</a> ·
-  <a href="https://github.com/spencer-life/Padlane/releases/download/v1.1.1/SHA256SUMS.txt">SHA-256</a>
+  <a href="https://github.com/spencer-life/Padlane/releases/download/v1.1.1/Quick-start.txt">Quick start</a>
 </p>
 
 ![Padlane dashboard showing a connected DualShock 4, battery estimate, report rate and both stick previews](images/padlane.png)
@@ -28,14 +27,14 @@
 
 ## Connect your DualShock 4
 
-Padlane works with **DualShock 4 v1 and v2**. Run the [Windows installer](https://github.com/spencer-life/Padlane/releases/download/v1.1.1/Padlane-1.1.1-Setup-x64.exe) or extract the entire portable ZIP and open `Padlane.exe`. The builds are unsigned, so Windows may show an unknown publisher warning.
+Padlane works with **DualShock 4 v1 and v2**. Run the [Windows installer](https://github.com/spencer-life/Padlane/releases/download/v1.1.1/Padlane-1.1.1-Setup-x64.exe) or extract the entire portable ZIP and open `Padlane.exe`. Windows may show an unknown publisher warning because the builds are unsigned. You can check your download against the [SHA-256 checksums](https://github.com/spencer-life/Padlane/releases/download/v1.1.1/SHA256SUMS.txt).
 
 - **USB** — Plug in a Micro-USB data cable. A charge-only cable can light up the pad without sending input.
 - **Bluetooth** — Unplug the controller and switch it off. Hold **SHARE + PS** until the light flashes rapidly. In Windows, choose **Add device → Bluetooth → Wireless Controller**.
 
 Open **Live inputs** and move both sticks. You can also choose **Try demo** to explore without a controller.
 
-## Keep an eye on the connection
+## Monitor your connection
 
 <img src="images/overlay.png" width="292" alt="The in-game overlay showing Bluetooth, 15% battery and 218 reports per second">
 
@@ -52,6 +51,13 @@ Set the controller on a desk and select **Tuning → Measure drift**. Leave both
 **In Native mode, tuning is a preview.** Apply the suggested deadzones in the game itself.
 
 ## Common questions
+
+<details>
+<summary><strong>Why can’t Padlane open my controller?</strong></summary>
+
+Another app may have exclusive access. Close other controller tools, reconnect the pad and choose **Pairing guide → Scan again**.
+
+</details>
 
 <details>
 <summary><strong>Why is there a dash instead of a battery percentage?</strong></summary>
