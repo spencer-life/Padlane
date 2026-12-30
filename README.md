@@ -36,12 +36,9 @@ Open **Live inputs** and move both sticks. Choose **Try demo** to explore withou
 
 ## Choose how to play
 
-| Feature | Native mode · default | PlayStation Output · optional |
-| --- | --- | --- |
-| What the game sees | Your physical controller | One virtual USB DualShock 4 |
-| Stick tuning | Preview in Padlane | Applied to game input |
-| Extra drivers | None | ViGEmBus and HidHide |
-| While playing | Padlane is optional for monitoring | Keep Padlane running with **PS4 active** |
+**Native mode** is on by default. The game reads your physical controller directly. Open Padlane to monitor the connection or preview your tuning. No extra drivers are needed.
+
+**PlayStation Output** applies your tuning to one virtual USB DualShock 4. It requires ViGEmBus and HidHide. Keep Padlane running with **PS4 active** while you play.
 
 ## Calibrate each stick
 
